@@ -10,7 +10,6 @@ let students = [
     { name: "Xinyao Qin", grade: "Ph.D. Student", major: "Automation", group: "Member of Manipulation", img: "xinyaoqin.jpg" },
     { name: "Jayson Chia", grade: "B.S. Student", major: "Automation", group: "Member of Perception", img: "jiachengxie.jpg" },
     { name: "Yiru Law", grade: "B.S. Student", major: "Automation", group: "Member of Manipulation", img: "yiruliu.jpeg" },
-    { name: "Zixu Wang", grade: "B.S. Student", major: "Automation", group: "Member of Perception", img: "zixuwang.JPG" },
     { name: "Yongyu Yang", grade: "B.S. Student", major: "Automation", group: "Member of Manipulation", img: "yongyuyang.jpg" },
     { name: "Han Ren", grade: "B.S. Student", major: "Mechanical Engineering", group: "Member of Navigation", img: "hanren.jpg" },
     { name: "Shujin Bai", grade: "B.S. Student", major: "Mechanical Engineering", group: "Member of Hardware", img: "shujinbai.jpg" },
